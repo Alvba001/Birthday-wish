@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Happy Birthday Jiddo 🎂</title>
+  <style>
+    body {
+      margin: 0;
+      padding: 0;
+      background: linear-gradient(135deg, #ff9a9e, #fad0c4);
+      height: 100vh;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+      font-family: 'Poppins', sans-serif;
+      overflow: hidden;
+    }
+    h1 {
+      font-size: 3rem;
+      color: white;
+      text-shadow: 2px 2px 5px rgba(0,0,0,0.2);
+      animation: glow 2s ease-in-out infinite alternate;
+    }
+    h2 {
+      font-size: 1.5rem;
+      color: #fff;
+      margin-top: 10px;
+    }
+    @keyframes glow {
+      from { text-shadow: 0 0 10px #ff99cc, 0 0 20px #ff3399; }
+      to { text-shadow: 0 0 20px #ff66cc, 0 0 40px #ff3399; }
+    }
+    .message {
+      margin-top: 20px;
+      font-size: 1.2rem;
+      color: white;
+      background: rgba(255,255,255,0.2);
+      padding: 15px 25px;
+      border-radius: 15px;
+      box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+    }
+    .heart {
+      position: absolute;
+      color: red;
+      font-size: 20px;
+      animation: float 5s infinite;
+    }
+    @keyframes float {
+      0% { transform: translateY(0); opacity: 1; }
+      100% { transform: translateY(-800px); opacity: 0; }
+    }
+  </style>
+</head>
+<body>
+  <h1>🎉 Happy Birthday, My Queen! 🎂</h1>
+  <h2>Wishing you endless joy, love, and smiles ❤️</h2>
+  <div class="message">
+    <p>You are the most beautiful part of my world 🌍</p>
+    <p>console.log("I love you beyond words 💕");</p>
+    <p>alert("Today is all about YOU ✨");</p>
+  </div>
+
+  <script>
+    function createHeart() {
+      const heart = document.createElement("div");
+      heart.classList.add("heart");
+      heart.innerHTML = "❤️";
+      heart.style.left = Math.random() * window.innerWidth + "px";
+      heart.style.top = window.innerHeight + "px";
+      document.body.appendChild(heart);
+
+      let duration = 4000 + Math.random() * 2000;
+      heart.style.animationDuration = duration + "ms";
+
+      setTimeout(() => {
+        heart.remove();
+      }, duration);
+    }
+    setInterval(createHeart, 300);
+  </script>
+</body>
+</html>
